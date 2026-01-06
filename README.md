@@ -48,11 +48,12 @@ O objetivo do projeto é praticar conceitos fundamentais de **estruturação de 
 
 Isso abrirá o site em seu navegador padrão, e você poderá visualizar e testar as alterações em tempo real.
 
-## Deploy
+## 🌐 Deploy
 
-Este site está disponível publicamente através do **GitHub Pages**. Você pode acessar a versão online pelo link abaixo:
+O projeto está publicado no **GitHub Pages** e pode ser acessado em:
 
-- [Formulário de Login](https://github.com/MichelleGSilva/formulario-de-login)
+🔗 https://michellegsilva.github.io/formulario-de-login/
+
 
 ## Contribuindo
 
